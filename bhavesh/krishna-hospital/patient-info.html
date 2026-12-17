@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="theme-color" content="#123B5D"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<title>Patient Information – Krishna Hospital, Ahore</title>
+<meta name="description" content="Patient information guide for Krishna Hospital, Ahore – what to bring, visiting hours and OPD timings."/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="animations.css"/>
+</head>
+<body>
+<!-- Floating Language Toggle -->
+<div class="lang-float">
+  <div class="lang-float-label">Language</div>
+  <div class="lang-float-btns">
+    <button class="lang-btn active" data-lang="en">EN</button>
+    <button class="lang-btn hindi-btn" data-lang="hi">हिं</button>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <a href="index.html" class="logo-img-link">
+          <img src="picture/logo.jpeg" alt="Krishna Hospital" class="header-logo-img"/>
+        </a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="en">Home</span><span class="hi">होम</span></a></li>
+          <li><a href="about.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><span class="en">About</span><span class="hi">हमारे बारे में</span></a></li>
+          <li><a href="doctors.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg><span class="en">Doctors</span><span class="hi">डॉक्टर</span></a></li>
+          <li><a href="departments.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg><span class="en">Departments</span><span class="hi">विभाग</span></a></li>
+          <li><a href="appointment.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg><span class="en">Appointment</span><span class="hi">अपॉइंटमेंट</span></a></li>
+          <li><a href="contact.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.4 5.4l.91-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="en">Contact</span><span class="hi">संपर्क</span></a></li>
+          <li><a href="hospital-history.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="en">Our History</span><span class="hi">हमारा इतिहास</span></a></li>
+          <li><a href="government-schemes.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="en">Govt. Schemes</span><span class="hi">सरकारी योजनाएं</span></a></li>
+          <li><a href="emergency.html" class="nav-emg"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.4 5.4l.91-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="en">24×7 Emergency</span><span class="hi">24×7 आपातकाल</span></a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="page-banner">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a> ›
+      <span><span class="en">Patient Information</span><span class="hi">मरीज जानकारी</span></span>
+    </div>
+    <h1><span class="en">Patient Information</span><span class="hi">मरीज जानकारी</span></h1>
+    <p><span class="en">Everything you need to know before visiting Krishna Hospital.</span><span class="hi">कृष्णा हॉस्पिटल आने से पहले जरूरी जानकारी।</span></p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label"><span class="en">Be Prepared</span><span class="hi">तैयार रहें</span></p>
+    <h2 class="section-title"><span class="en">Before Your Visit</span><span class="hi">अस्पताल आने से पहले</span></h2>
+    <p class="section-sub">
+      <span class="en">To make your hospital visit convenient and smooth, please consider bringing the following.</span>
+      <span class="hi">अपनी अस्पताल यात्रा को सुविधाजनक बनाने के लिए निम्नलिखित दस्तावेज साथ लाएं।</span>
+    </p>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>
+          📋 <span class="en">What to Bring</span><span class="hi">क्या लाएं</span>
+        </h3>
+        <ul class="checklist">
+          <li>
+            <span class="check">✅</span>
+            <span>
+              <span class="en">Previous medical reports, if available.</span>
+              <span class="hi">पुरानी मेडिकल रिपोर्ट, यदि उपलब्ध हो।</span>
+            </span>
+          </li>
+          <li>
+            <span class="check">✅</span>
+            <span>
+              <span class="en">Current medication details.</span>
+              <span class="hi">वर्तमान में ली जा रही दवाओं की जानकारी।</span>
+            </span>
+          </li>
+          <li>
+            <span class="check">✅</span>
+            <span>
+              <span class="en">Previous prescriptions from other doctors.</span>
+              <span class="hi">पुराने डॉक्टर के प्रिस्क्रिप्शन।</span>
+            </span>
+          </li>
+          <li>
+            <span class="check">✅</span>
+            <span>
+              <span class="en">Relevant identification documents.</span>
+              <span class="hi">आवश्यक पहचान पत्र।</span>
+            </span>
+          </li>
+          <li>
+            <span class="check">✅</span>
+            <span>
+              <span class="en">Appointment confirmation, if booked in advance.</span>
+              <span class="hi">अपॉइंटमेंट की पुष्टि, यदि पहले से बुक किया गया हो।</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>
+          🕐 <span class="en">Hospital Visit Information</span><span class="hi">अस्पताल जानकारी</span>
+        </h3>
+        <div class="visit-info-row">
+          <span class="vi-label"><span class="en">OPD Timings</span><span class="hi">ओपीडी समय</span></span>
+          <span class="vi-val"><span class="en">[To be confirmed]</span><span class="hi">[पुष्टि होनी है]</span></span>
+        </div>
+        <div class="visit-info-row">
+          <span class="vi-label"><span class="en">Visiting Hours</span><span class="hi">मिलने का समय</span></span>
+          <span class="vi-val"><span class="en">[To be confirmed]</span><span class="hi">[पुष्टि होनी है]</span></span>
+        </div>
+        <div class="visit-info-row">
+          <span class="vi-label"><span class="en">Appointment</span><span class="hi">अपॉइंटमेंट</span></span>
+          <span class="vi-val"><span class="en">02978-294444 / 94139 69774 / 94142 62727</span><span class="hi">[फोन नंबर]</span></span>
+        </div>
+        <div class="visit-info-row">
+          <span class="vi-label"><span class="en">Emergency</span><span class="hi">आपातकाल</span></span>
+          <span class="vi-val" style="color:var(--danger);font-weight:600;">24×7</span>
+        </div>
+        <div class="visit-info-row">
+          <span class="vi-label"><span class="en">WhatsApp</span><span class="hi">व्हाट्सऐप</span></span>
+          <span class="vi-val"><span class="en">02978-294444 / 94139 69774 / 94142 62727</span><span class="hi">[व्हाट्सऐप नंबर]</span></span>
+        </div>
+        <div style="margin-top:16px;">
+          <a href="contact.html" class="btn btn-secondary" style="font-size:.88rem;padding:9px 18px;width:100%;justify-content:center;">
+            📞 <span class="en">Contact Hospital for Timings</span><span class="hi">समय के लिए संपर्क करें</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tips -->
+<section class="section-alt">
+  <div class="container">
+    <p class="section-label"><span class="en">Helpful Tips</span><span class="hi">उपयोगी सुझाव</span></p>
+    <h2 class="section-title"><span class="en">Patient Tips</span><span class="hi">मरीजों के लिए सुझाव</span></h2>
+    <div class="why-grid">
+      <div class="why-item"><span class="why-icon">📅</span><div><h4><span class="en">Book in Advance</span><span class="hi">पहले से बुक करें</span></h4></div></div>
+      <div class="why-item"><span class="why-icon">📋</span><div><h4><span class="en">Carry Medical Records</span><span class="hi">मेडिकल रिकॉर्ड लाएं</span></h4></div></div>
+      <div class="why-item"><span class="why-icon">💊</span><div><h4><span class="en">List Your Medications</span><span class="hi">दवाओं की सूची रखें</span></h4></div></div>
+      <div class="why-item"><span class="why-icon">🕐</span><div><h4><span class="en">Arrive on Time</span><span class="hi">समय पर पहुंचें</span></h4></div></div>
+      <div class="why-item"><span class="why-icon">👥</span><div><h4><span class="en">Bring a Companion</span><span class="hi">साथ कोई लाएं</span></h4></div></div>
+      <div class="why-item"><span class="why-icon">📝</span><div><h4><span class="en">Note Your Symptoms</span><span class="hi">लक्षण नोट करें</span></h4></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container" style="text-align:center;">
+    <h2 class="section-title" style="margin:0 auto 10px;">
+      <span class="en">Ready to Visit?</span><span class="hi">आने के लिए तैयार हैं?</span>
+    </h2>
+    <p style="color:var(--gray);max-width:500px;margin:0 auto 28px;font-size:.97rem;">
+      <span class="en">Book your appointment or contact us for more information.</span>
+      <span class="hi">अपॉइंटमेंट बुक करें या अधिक जानकारी के लिए संपर्क करें।</span>
+    </p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="appointment.html" class="btn btn-primary">📅 <span class="en">Book Appointment</span><span class="hi">अपॉइंटमेंट बुक करें</span></a>
+      <a href="contact.html" class="btn btn-secondary">📞 <span class="en">Contact Us</span><span class="hi">संपर्क करें</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo-wrap"><a href="index.html" class="logo-img-link"><img src="picture/logo.jpeg" alt="Krishna Hospital - General Surgical &amp; Sonography Center, Ahore" class="header-logo-img"/></a></div><p><span class="en">Ahore, Rajasthan.</span><span class="hi">आहोर, राजस्थान।</span></p><div class="footer-tagline"><span class="en">Your Health. Our Priority.</span><span class="hi">आपका स्वास्थ्य, हमारी प्राथमिकता।</span></div></div>
+      <div class="footer-col"><h4><span class="en">Quick Links</span><span class="hi">त्वरित लिंक</span></h4><ul><li><a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a></li><li><a href="about.html"><span class="en">About Us</span><span class="hi">हमारे बारे में</span></a></li><li><a href="doctors.html"><span class="en">Our Doctors</span><span class="hi">डॉक्टर</span></a></li><li><a href="departments.html"><span class="en">Departments</span><span class="hi">विभाग</span></a></li><li><a href="emergency.html"><span class="en">Emergency</span><span class="hi">आपातकाल</span></a></li><li><a href="appointment.html"><span class="en">Appointment</span><span class="hi">अपॉइंटमेंट</span></a></li><li><a href="contact.html"><span class="en">Contact</span><span class="hi">संपर्क</span></a></li></ul></div>
+      <div class="footer-col"><h4><span class="en">Services</span><span class="hi">सेवाएं</span></h4><ul><li><a href="departments.html"><span class="en">General Medicine</span><span class="hi">सामान्य चिकित्सा</span></a></li><li><a href="departments.html"><span class="en">OPD Services</span><span class="hi">ओपीडी</span></a></li><li><a href="emergency.html"><span class="en">24×7 Emergency</span><span class="hi">आपातकाल</span></a></li><li><a href="patient-info.html"><span class="en">Patient Info</span><span class="hi">मरीज जानकारी</span></a></li><li><a href="faq.html"><span class="en">FAQs</span><span class="hi">प्रश्न</span></a></li></ul></div>
+      <div class="footer-col"><h4><span class="en">Contact</span><span class="hi">संपर्क</span></h4><ul class="footer-contact"><li><span class="fc-icon">📍</span><span>Falna Road, Mangliya Colony, Ahore, Rajasthan 307029</span></li><li><span class="fc-icon">📞</span><span>94139 69774</span></li><li><span class="fc-icon">💬</span><span>[WhatsApp]</span></li><li><span class="fc-icon">🚨</span><span>Emergency: 24×7</span></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="copyright">© 2026 Krishna Hospital. All Rights Reserved.</div>
+      <p class="disclaimer"><span class="en">Medical Disclaimer: Information on this website is for general informational purposes only.</span><span class="hi">चिकित्सा अस्वीकरण: यह जानकारी केवल सामान्य जानकारी के लिए है।</span></p>
+    </div>
+  </div>
+</footer>
+
+<a href="emergency.html" class="float-emergency" title="Emergency">🚨</a>
+<script src="script.js"></script>
+</body>
+</html>

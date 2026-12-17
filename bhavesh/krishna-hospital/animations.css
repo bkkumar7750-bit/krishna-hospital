@@ -1,0 +1,486 @@
+/* ============================================================
+   KRISHNA HOSPITAL – Premium Animation System
+   Pure CSS + Intersection Observer  |  No dependencies
+   Respects prefers-reduced-motion
+   ============================================================ */
+
+/* ── 0. Reduced Motion — disable everything ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* ============================================================
+   1. KEYFRAME LIBRARY
+   ============================================================ */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translateX(32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeRight {
+  from { opacity: 0; transform: translateX(-32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes scaleUp {
+  from { opacity: 0; transform: scale(.96) translateY(16px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes floatY {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-8px); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+@keyframes navUnderline {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 0   rgba(40,127,131,.35); }
+  70%  { box-shadow: 0 0 0 10px rgba(40,127,131,.00); }
+  100% { box-shadow: 0 0 0 0   rgba(40,127,131,.00); }
+}
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spinOnce {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   2. SCROLL REVEAL BASE CLASSES
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transition: opacity .55s ease, transform .55s cubic-bezier(.22,.61,.36,1);
+  will-change: opacity, transform;
+}
+.reveal.reveal-up      { transform: translateY(32px); }
+.reveal.reveal-down    { transform: translateY(-24px); }
+.reveal.reveal-left    { transform: translateX(-36px); }
+.reveal.reveal-right   { transform: translateX(36px); }
+.reveal.reveal-scale   { transform: scale(.95); }
+.reveal.reveal-fade    { transform: none; }
+
+/* When visible */
+.reveal.in-view {
+  opacity: 1;
+  transform: translate(0) scale(1);
+}
+
+/* Stagger delays */
+.reveal-d1 { transition-delay: .08s; }
+.reveal-d2 { transition-delay: .16s; }
+.reveal-d3 { transition-delay: .24s; }
+.reveal-d4 { transition-delay: .32s; }
+.reveal-d5 { transition-delay: .40s; }
+.reveal-d6 { transition-delay: .48s; }
+
+/* ============================================================
+   3. HERO SECTION ANIMATIONS
+   ============================================================ */
+.hero-badge    { animation: fadeDown .6s ease both; animation-delay: .1s; }
+.hero-title    { animation: fadeUp   .7s cubic-bezier(.22,.61,.36,1) both; animation-delay: .25s; }
+.hero-sub      { animation: fadeUp   .6s ease both; animation-delay: .40s; }
+.hero-desc     { animation: fadeUp   .6s ease both; animation-delay: .52s; }
+.hero-btns     { animation: fadeUp   .6s ease both; animation-delay: .64s; }
+.hero-stats    { animation: fadeUp   .6s ease both; animation-delay: .78s; }
+
+/* Hero background image fade-in */
+.hero-bg {
+  animation: fadeIn .9s ease both;
+}
+
+/* ============================================================
+   4. HEADER & NAVIGATION
+   ============================================================ */
+header {
+  animation: fadeDown .5s ease both;
+}
+
+/* Nav link animated underline */
+nav ul li a {
+  position: relative;
+}
+nav ul li a::after {
+  content: '';
+  position: absolute; bottom: 2px; left: 8px; right: 8px;
+  height: 2px; background: var(--ocean);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .25s cubic-bezier(.22,.61,.36,1);
+  border-radius: 2px;
+}
+nav ul li a:hover::after,
+nav ul li a.active::after { transform: scaleX(1); }
+/* Don't show underline on emergency btn */
+.nav-emg::after { display: none !important; }
+
+/* Mobile nav smooth open */
+nav.open { animation: fadeDown .3s ease both; }
+
+/* Hamburger morph */
+.hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+.hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+/* ============================================================
+   5. BUTTONS
+   ============================================================ */
+.btn {
+  position: relative;
+  overflow: hidden;
+}
+/* Ripple on click */
+.btn::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: rgba(255,255,255,.18);
+  transform: scale(0);
+  border-radius: inherit;
+  transition: transform .4s ease, opacity .4s ease;
+  opacity: 0;
+}
+.btn:active::after {
+  transform: scale(1);
+  opacity: 1;
+  transition: 0s;
+}
+/* Arrow nudge on CTA buttons */
+.btn svg {
+  transition: transform .22s ease;
+}
+.btn:hover svg {
+  transform: translateX(2px);
+}
+/* Appointment + WhatsApp gentle pulse on first load */
+.btn-gold,
+.btn-green {
+  animation: pulseRing 2.5s ease 1.2s 1;
+}
+
+/* ============================================================
+   6. SERVICE CARDS — staggered entrance
+   ============================================================ */
+.svc-card, .dept-card, .spl-card {
+  transition:
+    transform .3s cubic-bezier(.22,.61,.36,1),
+    box-shadow .3s ease,
+    border-color .3s ease;
+}
+.svc-card:hover  { transform: translateY(-5px); }
+.dept-card:hover { transform: translateY(-4px); }
+.spl-card:hover  { transform: translateY(-4px); }
+
+/* Icon spin on card hover */
+.svc-card:hover .svc-icon-wrap svg {
+  animation: spinOnce .5s ease 1;
+}
+
+/* ============================================================
+   7. DOCTOR CARDS
+   ============================================================ */
+.doc-card {
+  transition: transform .3s cubic-bezier(.22,.61,.36,1), box-shadow .3s ease;
+}
+.doc-card:hover { transform: translateY(-6px); }
+
+/* Avatar photo subtle zoom */
+.doc-avatar { overflow: hidden; }
+.doc-avatar img {
+  transition: transform .45s ease;
+}
+.doc-card:hover .doc-avatar img {
+  transform: scale(1.07);
+}
+
+/* Doc btn arrow nudge */
+.doc-btn svg {
+  transition: transform .22s ease;
+}
+.doc-btn:hover svg {
+  transform: translateX(3px);
+}
+
+/* ============================================================
+   8. WHY CARDS
+   ============================================================ */
+.why-card {
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.why-card:hover { transform: translateY(-4px); }
+
+.why-icon-wrap {
+  transition: transform .35s cubic-bezier(.22,.61,.36,1), background .28s ease, color .28s ease;
+}
+.why-card:hover .why-icon-wrap {
+  transform: rotate(-6deg) scale(1.1);
+}
+
+/* ============================================================
+   9. TIMELINE (Hospital History)
+   ============================================================ */
+.tl-dot {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.tl-item:hover .tl-dot {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 5px rgba(40,127,131,.18);
+}
+.tl-content {
+  transition: transform .28s ease, box-shadow .28s ease;
+}
+.tl-content:hover { transform: translateY(-3px); }
+
+/* ============================================================
+   10. SCHEME CARDS
+   ============================================================ */
+.scheme-card {
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+.scheme-card:hover {
+  box-shadow: 0 12px 48px rgba(18,59,93,.20);
+  transform: translateY(-2px);
+}
+.info-scheme-card {
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.info-scheme-card:hover { transform: translateY(-4px); }
+
+/* ============================================================
+   11. FOOTER FADE-UP
+   ============================================================ */
+footer .footer-grid {
+  animation: none; /* controlled by scroll observer */
+}
+
+/* Footer social/contact icon hover */
+.f-cinfo-icon {
+  transition: transform .22s ease, color .22s ease;
+}
+.footer-contact-row:hover .f-cinfo-icon,
+.f-cinfo-row:hover .f-cinfo-icon {
+  transform: scale(1.2) rotate(-5deg);
+  color: var(--sage);
+}
+
+/* Footer links */
+.footer-col ul li a {
+  transition: color .2s ease, padding-left .2s ease, transform .2s ease;
+}
+
+/* ============================================================
+   12. ABOUT CARD
+   ============================================================ */
+.about-card {
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+.about-card:hover { transform: translateY(-3px); }
+
+.about-tag {
+  transition: background .22s ease, transform .22s ease;
+}
+.about-tag:hover {
+  background: rgba(255,255,255,.22);
+  transform: scale(1.05);
+}
+
+/* ============================================================
+   13. MV BOXES (Mission / Vision)
+   ============================================================ */
+.mv-box {
+  transition: border-color .25s ease, background .25s ease, transform .25s ease;
+}
+.mv-box:hover {
+  border-left-color: var(--ocean);
+  background: var(--bg2);
+  transform: translateX(4px);
+}
+
+/* ============================================================
+   14. FAQ
+   ============================================================ */
+.faq-item {
+  transition: box-shadow .25s ease;
+}
+.faq-item:hover { box-shadow: 0 4px 18px rgba(18,59,93,.10); }
+
+.faq-a {
+  transition: max-height .35s cubic-bezier(.22,.61,.36,1), opacity .3s ease;
+}
+
+/* ============================================================
+   15. FACILITY CARDS
+   ============================================================ */
+.facility-card, .dept-hist-card, .doc-item, .sch-point {
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.facility-card:hover  { transform: translateY(-4px); }
+.dept-hist-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(18,59,93,.12); }
+.doc-item:hover       { transform: translateY(-2px); }
+.sch-point:hover      { transform: translateY(-2px); }
+
+/* ============================================================
+   16. HELP DESK NUMBERS
+   ============================================================ */
+.hd-num {
+  transition: background .22s ease, transform .22s ease, padding-left .22s ease;
+}
+.hd-num:hover {
+  background: rgba(255,255,255,.18);
+  padding-left: 22px;
+}
+
+/* ============================================================
+   17. FLOATING EMERGENCY BUTTON
+   ============================================================ */
+.float-emg {
+  transition: transform .25s cubic-bezier(.22,.61,.36,1), box-shadow .25s ease;
+}
+.float-emg:hover {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+/* ============================================================
+   18. LANG FLOAT WIDGET
+   ============================================================ */
+.lang-float {
+  animation: fadeRight .6s ease both;
+  animation-delay: 1s;
+}
+.lang-btn {
+  transition: background .2s ease, color .2s ease, transform .15s ease;
+}
+.lang-btn:hover { transform: scale(1.05); }
+
+/* ============================================================
+   19. HERO IMAGE HOVER ZOOM (group photo)
+   ============================================================ */
+.hero { overflow: hidden; }
+.hero-bg {
+  transition: transform 6s ease;
+  transform-origin: center center;
+}
+.hero:hover .hero-bg {
+  transform: scale(1.03);
+}
+
+/* ============================================================
+   20. PAGE TRANSITION (fade body on load)
+   ============================================================ */
+body {
+  animation: fadeIn .4s ease both;
+}
+
+/* ============================================================
+   21. SECTION DIVIDER ANIMATION
+   ============================================================ */
+.section-divider {
+  position: relative; overflow: hidden;
+}
+.section-divider::after {
+  content: '';
+  position: absolute; top: 0; left: -100%; right: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(40,127,131,.4), transparent);
+  animation: shimmer 2.5s ease 1;
+}
+
+/* ============================================================
+   22. STEP ITEMS (Gov Schemes)
+   ============================================================ */
+.step-item {
+  transition: transform .28s ease;
+}
+.step-item:hover { transform: translateY(-4px); }
+.step-num {
+  transition: transform .28s cubic-bezier(.22,.61,.36,1), box-shadow .28s ease;
+}
+.step-item:hover .step-num {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(18,59,93,.20);
+}
+
+/* ============================================================
+   23. CONTACT CARD ROWS
+   ============================================================ */
+.cinfo-row {
+  transition: transform .22s ease;
+}
+.cinfo-row:hover { transform: translateX(4px); }
+
+/* ============================================================
+   24. GALLERY ITEMS
+   ============================================================ */
+.gallery-item {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.gallery-item:hover { transform: scale(1.03); }
+
+/* ============================================================
+   25. LOGO HOVER
+   ============================================================ */
+.header-logo-img {
+  transition: opacity .22s ease, transform .22s ease;
+}
+.header-logo-img:hover {
+  opacity: .90;
+  transform: scale(1.02);
+}
+.footer-logo-img {
+  transition: opacity .22s ease, transform .22s ease;
+}
+.footer-logo-img:hover { opacity: .80; transform: scale(1.02); }
+
+/* ============================================================
+   26. DOCTOR SLIDER ARROWS
+   ============================================================ */
+.doc-arrow, .insta-arrow {
+  transition: background .22s ease, color .22s ease, transform .22s ease, box-shadow .22s ease;
+}
+.doc-arrow:hover  { transform: scale(1.1); }
+.insta-arrow:hover { transform: scale(1.1); }
+
+/* ============================================================
+   27. MAP BOX
+   ============================================================ */
+.map-box {
+  transition: border-color .3s ease, box-shadow .3s ease;
+}
+.map-box:hover {
+  border-color: var(--ocean);
+  box-shadow: 0 4px 20px rgba(40,127,131,.12);
+}
+
+/* ============================================================
+   28. SCROLL PROGRESS BAR
+   ============================================================ */
+#scroll-progress {
+  position: fixed; top: 0; left: 0; z-index: 9999;
+  height: 3px; width: 0%;
+  background: linear-gradient(90deg, var(--navy), var(--ocean), var(--sage));
+  transition: width .08s linear;
+  pointer-events: none;
+}

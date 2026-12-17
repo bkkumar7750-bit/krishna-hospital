@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="theme-color" content="#123B5D"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<title>FAQs – Krishna Hospital, Ahore</title>
+<meta name="description" content="Frequently asked questions about Krishna Hospital, Ahore – services, appointments, emergency and more."/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="animations.css"/>
+</head>
+<body>
+<!-- Floating Language Toggle -->
+<div class="lang-float">
+  <div class="lang-float-label">Language</div>
+  <div class="lang-float-btns">
+    <button class="lang-btn active" data-lang="en">EN</button>
+    <button class="lang-btn hindi-btn" data-lang="hi">हिं</button>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <a href="index.html" class="logo-img-link">
+          <img src="picture/logo.jpeg" alt="Krishna Hospital" class="header-logo-img"/>
+        </a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="en">Home</span><span class="hi">होम</span></a></li>
+          <li><a href="about.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><span class="en">About</span><span class="hi">हमारे बारे में</span></a></li>
+          <li><a href="doctors.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg><span class="en">Doctors</span><span class="hi">डॉक्टर</span></a></li>
+          <li><a href="departments.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg><span class="en">Departments</span><span class="hi">विभाग</span></a></li>
+          <li><a href="appointment.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg><span class="en">Appointment</span><span class="hi">अपॉइंटमेंट</span></a></li>
+          <li><a href="contact.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.4 5.4l.91-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="en">Contact</span><span class="hi">संपर्क</span></a></li>
+          <li><a href="hospital-history.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="en">Our History</span><span class="hi">हमारा इतिहास</span></a></li>
+          <li><a href="government-schemes.html"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="en">Govt. Schemes</span><span class="hi">सरकारी योजनाएं</span></a></li>
+          <li><a href="emergency.html" class="nav-emg"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.4 5.4l.91-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="en">24×7 Emergency</span><span class="hi">24×7 आपातकाल</span></a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="page-banner">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a> ›
+      <span><span class="en">FAQs</span><span class="hi">सामान्य प्रश्न</span></span>
+    </div>
+    <h1><span class="en">Frequently Asked Questions</span><span class="hi">अक्सर पूछे जाने वाले प्रश्न</span></h1>
+    <p><span class="en">Answers to common questions about Krishna Hospital.</span><span class="hi">कृष्णा हॉस्पिटल के बारे में सामान्य प्रश्नों के उत्तर।</span></p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label"><span class="en">Common Questions</span><span class="hi">सामान्य प्रश्न</span></p>
+    <h2 class="section-title"><span class="en">FAQs</span><span class="hi">अक्सर पूछे जाने वाले प्रश्न</span></h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q1. Where is Krishna Hospital located?</span><span class="hi">प्रश्न 1. कृष्णा हॉस्पिटल कहां स्थित है?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">Krishna Hospital is located in Ahore, Rajasthan, India. For the exact address, please visit our <a href="contact.html">Contact</a> page.</span>
+          <span class="hi">कृष्णा हॉस्पिटल आहोर, राजस्थान, भारत में स्थित है। सटीक पते के लिए हमारा <a href="contact.html">संपर्क</a> पेज देखें।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q2. How can I book an appointment?</span><span class="hi">प्रश्न 2. अपॉइंटमेंट कैसे बुक कर सकते हैं?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">You can request an appointment through our website's <a href="appointment.html">appointment form</a>, or contact us on WhatsApp. Our team will confirm your appointment availability.</span>
+          <span class="hi">आप हमारी वेबसाइट के <a href="appointment.html">अपॉइंटमेंट फॉर्म</a> के माध्यम से या व्हाट्सऐप पर संपर्क करके अपॉइंटमेंट का अनुरोध कर सकते हैं।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q3. Does Krishna Hospital provide emergency services?</span><span class="hi">प्रश्न 3. क्या अस्पताल में आपातकालीन सुविधा उपलब्ध है?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">Yes, 24×7 emergency assistance is available at Krishna Hospital. For emergencies, please visit the hospital directly or call the emergency number. For more details, see our <a href="emergency.html">Emergency</a> page.</span>
+          <span class="hi">हां, कृष्णा हॉस्पिटल में 24×7 आपातकालीन सहायता उपलब्ध है। अधिक जानकारी के लिए हमारा <a href="emergency.html">आपातकाल</a> पेज देखें।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q4. Which services are available at Krishna Hospital?</span><span class="hi">प्रश्न 4. अस्पताल में कौन-सी सेवाएं उपलब्ध हैं?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">General Medicine and OPD (Outpatient Department) services are available. For current service availability and department details, please contact the hospital or visit our <a href="departments.html">Departments</a> page.</span>
+          <span class="hi">सामान्य चिकित्सा और ओपीडी सेवाएं उपलब्ध हैं। अन्य सुविधाओं की जानकारी के लिए अस्पताल से संपर्क करें या <a href="departments.html">विभाग</a> पेज देखें।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q5. Can I contact the hospital on WhatsApp?</span><span class="hi">प्रश्न 5. क्या व्हाट्सऐप पर संपर्क कर सकते हैं?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">Yes, you can contact the hospital through its official WhatsApp number for appointment requests and general enquiries.</span>
+          <span class="hi">हां, आप अपॉइंटमेंट अनुरोध और सामान्य प्रश्नों के लिए अस्पताल के आधिकारिक व्हाट्सऐप नंबर पर संपर्क कर सकते हैं।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q6. What should I bring for my hospital visit?</span><span class="hi">प्रश्न 6. अस्पताल आते समय क्या लाएं?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">We recommend bringing: previous medical reports (if available), current medications list, previous prescriptions, relevant ID documents, and your appointment confirmation (if booked). Visit our <a href="patient-info.html">Patient Information</a> page for more details.</span>
+          <span class="hi">पुरानी मेडिकल रिपोर्ट, वर्तमान दवाओं की जानकारी, पुराने प्रिस्क्रिप्शन, पहचान पत्र और अपॉइंटमेंट पुष्टि साथ लाएं। अधिक जानकारी के लिए <a href="patient-info.html">मरीज जानकारी</a> पेज देखें।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q7. How many doctors are available at Krishna Hospital?</span><span class="hi">प्रश्न 7. कृष्णा हॉस्पिटल में कितने डॉक्टर हैं?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">Krishna Hospital has a team of 6–10 doctors. For specific doctor availability and consultation schedules, please contact the hospital.</span>
+          <span class="hi">कृष्णा हॉस्पिटल में 6–10 डॉक्टरों की टीम है। डॉक्टर की उपलब्धता और परामर्श समय के लिए अस्पताल से संपर्क करें।</span>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          <span><span class="en">Q8. What are the OPD timings?</span><span class="hi">प्रश्न 8. ओपीडी का समय क्या है?</span></span>
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          <span class="en">OPD timings are to be confirmed. Please contact the hospital directly for the current OPD schedule and doctor availability.</span>
+          <span class="hi">ओपीडी समय की पुष्टि अभी होनी है। कृपया वर्तमान ओपीडी समय और डॉक्टर उपलब्धता के लिए अस्पताल से संपर्क करें।</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Still have questions -->
+<section class="section-alt">
+  <div class="container" style="text-align:center;">
+    <h2 class="section-title" style="margin:0 auto 10px;">
+      <span class="en">Still Have Questions?</span><span class="hi">अभी भी प्रश्न हैं?</span>
+    </h2>
+    <p style="color:var(--gray);max-width:500px;margin:0 auto 28px;font-size:.97rem;">
+      <span class="en">Contact Krishna Hospital directly. Our team is happy to assist you.</span>
+      <span class="hi">सीधे कृष्णा हॉस्पिटल से संपर्क करें। हमारी टीम आपकी सहायता के लिए तैयार है।</span>
+    </p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-secondary">📞 <span class="en">Contact Us</span><span class="hi">संपर्क करें</span></a>
+      <a href="https://wa.me/919001466841" target="_blank" class="btn btn-green">💬 <span class="en">WhatsApp</span><span class="hi">व्हाट्सऐप</span></a>
+      <a href="appointment.html" class="btn btn-primary">📅 <span class="en">Book Appointment</span><span class="hi">अपॉइंटमेंट</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo-wrap"><a href="index.html" class="logo-img-link"><img src="picture/logo.jpeg" alt="Krishna Hospital - General Surgical &amp; Sonography Center, Ahore" class="header-logo-img"/></a></div><p><span class="en">Ahore, Rajasthan.</span><span class="hi">आहोर, राजस्थान।</span></p><div class="footer-tagline"><span class="en">Your Health. Our Priority.</span><span class="hi">आपका स्वास्थ्य, हमारी प्राथमिकता।</span></div></div>
+      <div class="footer-col"><h4><span class="en">Quick Links</span><span class="hi">त्वरित लिंक</span></h4><ul><li><a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a></li><li><a href="about.html"><span class="en">About Us</span><span class="hi">हमारे बारे में</span></a></li><li><a href="doctors.html"><span class="en">Our Doctors</span><span class="hi">डॉक्टर</span></a></li><li><a href="departments.html"><span class="en">Departments</span><span class="hi">विभाग</span></a></li><li><a href="emergency.html"><span class="en">Emergency</span><span class="hi">आपातकाल</span></a></li><li><a href="appointment.html"><span class="en">Appointment</span><span class="hi">अपॉइंटमेंट</span></a></li><li><a href="contact.html"><span class="en">Contact</span><span class="hi">संपर्क</span></a></li></ul></div>
+      <div class="footer-col"><h4><span class="en">Services</span><span class="hi">सेवाएं</span></h4><ul><li><a href="departments.html"><span class="en">General Medicine</span><span class="hi">सामान्य चिकित्सा</span></a></li><li><a href="departments.html"><span class="en">OPD Services</span><span class="hi">ओपीडी</span></a></li><li><a href="emergency.html"><span class="en">24×7 Emergency</span><span class="hi">आपातकाल</span></a></li><li><a href="patient-info.html"><span class="en">Patient Info</span><span class="hi">मरीज जानकारी</span></a></li><li><a href="faq.html"><span class="en">FAQs</span><span class="hi">प्रश्न</span></a></li></ul></div>
+      <div class="footer-col"><h4><span class="en">Contact</span><span class="hi">संपर्क</span></h4><ul class="footer-contact"><li><span class="fc-icon">📍</span><span>Falna Road, Mangliya Colony, Ahore, Rajasthan 307029</span></li><li><span class="fc-icon">📞</span><span>94139 69774</span></li><li><span class="fc-icon">💬</span><span>[WhatsApp]</span></li><li><span class="fc-icon">🚨</span><span>Emergency: 24×7</span></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="copyright">© 2026 Krishna Hospital. All Rights Reserved.</div>
+      <p class="disclaimer"><span class="en">Medical Disclaimer: Information on this website is for general informational purposes only and does not replace professional medical consultation.</span><span class="hi">चिकित्सा अस्वीकरण: यह जानकारी केवल सामान्य जानकारी के लिए है।</span></p>
+    </div>
+  </div>
+</footer>
+
+<a href="emergency.html" class="float-emergency" title="Emergency">🚨</a>
+<script src="script.js"></script>
+</body>
+</html>
